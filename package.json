@@ -1,0 +1,14 @@
+{
+  "name": "luxoramarket",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LUXORA Market storefront and serverless checkout backend",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mongodb": "^6.16.0",
+    "resend": "^4.5.1"
+  }
+}

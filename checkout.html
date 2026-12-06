@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111110">
+  <title>Checkout — LUXORA Market</title>
+  <link rel="icon" href="images/Luxora Logo.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="checkout.css">
+  <script defer src="checkout.js"></script>
+</head>
+<body class="checkout-body">
+  <header class="checkout-header">
+    <div class="wrap checkout-top">
+      <a class="checkout-back" href="/#products"><img src="assets/icon-arrow.png" width="14" height="14" alt=""><span>Back to store</span></a>
+      <ol class="checkout-steps" aria-label="Checkout progress">
+        <li class="is-active" data-step-indicator="1"><span>01</span> Order details</li>
+        <li data-step-indicator="2"><span>02</span> Payment</li>
+        <li data-step-indicator="3"><span>03</span> Delivery</li>
+      </ol>
+      <a class="brand checkout-brand" href="/" aria-label="LUXORA Market home"><img src="images/Luxora Logo.png" alt="" width="34" height="34"><span>LUXORA<small>MARKET</small></span></a>
+    </div>
+  </header>
+
+  <main class="wrap checkout-main">
+    <div class="checkout-layout">
+      <section class="checkout-left" aria-labelledby="checkout-heading">
+        <div data-view="form">
+          <div class="checkout-title-block">
+            <p class="eyebrow"><span></span> LUXORA CHECKOUT</p>
+            <h1 id="checkout-heading">Checkout</h1>
+            <p class="checkout-sub">Enter your email and select a supported payment method to continue.</p>
+          </div>
+
+          <form id="checkout-form" novalidate>
+            <div class="co-block">
+              <div class="co-block-head">
+                <span class="co-num">#1</span>
+                <div>
+                  <h2>Delivery details</h2>
+                  <p>Order updates and receipts are sent here via Resend.</p>
+                </div>
+              </div>
+              <div class="co-fields">
+                <label class="co-field" for="co-email">
+                  <span>Email address</span>
+                  <input id="co-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </label>
+                <label class="co-field" for="co-discord">
+                  <span>Discord invite link or username <small>(optional)</small></span>
+                  <input id="co-discord" name="discord" type="text" placeholder="discord.gg/yourserver or @username">
+                </label>
+              </div>
+            </div>
+
+            <div class="co-block">
+              <div class="co-block-head">
+                <span class="co-num">#2</span>
+                <div>
+                  <h2>Payment method</h2>
+                  <p>NOWPayments crypto is active now. Cards and wallets are currently unavailable.</p>
+                </div>
+              </div>
+
+              <div class="co-group">
+                <p class="co-group-label">Cards &amp; Instant Wallets <span>Unavailable now</span></p>
+                <div class="co-method-grid">
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/visa.png" width="24" height="24" alt="">
+                    <span><strong>Card</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/applepay.png" width="24" height="24" alt="">
+                    <span><strong>Apple Pay</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/googlepay.png" width="24" height="24" alt="">
+                    <span><strong>Google Pay</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/paypal.png" width="24" height="24" alt="">
+                    <span><strong>PayPal</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/cashapp.png" width="24" height="24" alt="">
+                    <span><strong>Cash App</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/venmo.png" width="24" height="24" alt="">
+                    <span><strong>Venmo</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/zelle.png" width="24" height="24" alt="">
+                    <span><strong>Zelle</strong><small>Unavailable now</small></span>
+                  </button>
+                  <button type="button" class="co-method is-disabled" disabled aria-disabled="true">
+                    <img src="assets/payments/skrill.png" width="24" height="24" alt="">
+                    <span><strong>Skrill</strong><small>Unavailable now</small></span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="co-group">
+                <p class="co-group-label is-live">Crypto via NOWPayments <span>Available now</span></p>
+                <div class="co-method-grid" role="radiogroup" aria-label="Crypto payment method">
+                  <button type="button" class="co-method is-selected" data-method="btc" role="radio" aria-checked="true">
+                    <img src="assets/payments/bitcoin.png" width="24" height="24" alt="">
+                    <span><strong>Bitcoin</strong><small>BTC</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="ltc" role="radio" aria-checked="false">
+                    <img src="assets/payments/litecoin.png" width="24" height="24" alt="">
+                    <span><strong>Litecoin</strong><small>LTC</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="eth" role="radio" aria-checked="false">
+                    <img src="assets/payments/eth.png" width="24" height="24" alt="">
+                    <span><strong>Ethereum</strong><small>ETH</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="sol" role="radio" aria-checked="false">
+                    <img src="assets/payments/solana.png" width="24" height="24" alt="">
+                    <span><strong>Solana</strong><small>SOL</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="usdttrc20" role="radio" aria-checked="false">
+                    <img src="assets/payments/usdt.png" width="24" height="24" alt="">
+                    <span><strong>USDT</strong><small>TRC-20</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="usdterc20" role="radio" aria-checked="false">
+                    <img src="assets/payments/usdt.png" width="24" height="24" alt="">
+                    <span><strong>USDT</strong><small>ERC-20</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="usdc" role="radio" aria-checked="false">
+                    <img src="assets/payments/usdc.png" width="24" height="24" alt="">
+                    <span><strong>USDC</strong><small>ERC-20</small></span>
+                  </button>
+                  <button type="button" class="co-method" data-method="usdcsol" role="radio" aria-checked="false">
+                    <img src="assets/payments/usdc.png" width="24" height="24" alt="">
+                    <span><strong>USDC</strong><small>Solana</small></span>
+                  </button>
+                  <button type="button" class="co-method co-method-wide" data-method="other" role="radio" aria-checked="false">
+                    <img src="assets/payments/crypto-all.png" width="24" height="24" alt="">
+                    <span><strong>Other Crypto</strong><small>200+ coins via NOWPayments</small></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <p id="co-error" class="co-error" role="alert" hidden></p>
+
+            <div class="co-submit-frame">
+              <button id="co-submit" type="submit" class="co-submit">
+                <span>Continue to payment</span>
+                <b data-co-total>$0.00</b>
+              </button>
+            </div>
+            <div class="co-foot-strip">
+              <div class="co-foot-logos" aria-hidden="true">
+                <img src="assets/payments/bitcoin.png" width="18" height="18" alt="">
+                <img src="assets/payments/litecoin.png" width="18" height="18" alt="">
+                <img src="assets/payments/eth.png" width="18" height="18" alt="">
+                <img src="assets/payments/usdt.png" width="18" height="18" alt="">
+                <img src="assets/payments/visa.png" width="18" height="18" alt="">
+                <img src="assets/payments/mastercard.png" width="18" height="18" alt="">
+              </div>
+              <span>Powered by NOWPayments · Email receipts via Resend</span>
+            </div>
+          </form>
+        </div>
+
+        <div data-view="payment" hidden>
+          <div class="checkout-title-block">
+            <p class="eyebrow"><span></span> ORDER <span data-order-id>LX-000000</span></p>
+            <h1 id="payment-heading">Complete your payment</h1>
+            <p class="checkout-sub" data-payment-subtitle>Send the exact crypto amount below to confirm your order.</p>
+          </div>
+          <div class="co-block co-status-card" id="co-payment-panel"></div>
+        </div>
+      </section>
+
+      <aside class="checkout-right" aria-label="Order summary">
+        <div class="co-summary">
+          <div class="co-summary-head">
+            <div>
+              <h2>Order summary</h2>
+              <p data-summary-count>1 item</p>
+            </div>
+            <a class="co-add-link" href="/#products">+ Add product</a>
+          </div>
+
+          <div id="co-items" class="co-items"></div>
+
+          <div class="co-totals">
+            <div><span>Subtotal</span><b data-co-subtotal>$0.00</b></div>
+            <div><span>Network / processing</span><span>Included</span></div>
+            <div class="co-total-row">
+              <div><strong>Total</strong><small>Prices in USD</small></div>
+              <strong class="co-total-amount" data-co-total>$0.00</strong>
+            </div>
+          </div>
+
+          <ul class="co-perks">
+            <li><img src="assets/icon-secure-checkout.png" width="18" height="18" alt=""><span>Secure NOWPayments checkout</span></li>
+            <li><img src="assets/icon-fast-delivery.png" width="18" height="18" alt=""><span>Automated boost delivery</span></li>
+            <li><img src="assets/icon-reliable-support.png" width="18" height="18" alt=""><span>Real Discord &amp; web support</span></li>
+            <li><img src="assets/boost-crystal.png" width="18" height="18" alt=""><span>Instant Resend email receipt</span></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

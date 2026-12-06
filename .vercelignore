@@ -1,0 +1,5 @@
+references/
+.env
+.env.local
+.env.*.local
+.git/

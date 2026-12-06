@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111110">
+  <meta name="description" content="Explore LUXORA Market’s demo collection of games, subscriptions, software, and digital gift cards.">
+  <title>LUXORA Market — Digital goods</title>
+  <link rel="icon" href="images/Luxora Logo.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="wrap nav-row">
+        <a class="brand" href="#home" aria-label="LUXORA Market home"><img src="images/Luxora Logo.png" alt="" width="39" height="39"><span>LUXORA<small>MARKET</small></span></a>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#home" aria-current="location">Home</a><a href="#products">Products</a><a href="#categories">Categories</a><a href="#support">Support</a>
+        </nav>
+        <div class="nav-tools">
+          <button type="button" class="search-button" aria-label="Search products" data-search><img src="assets/icon-search.png" alt=""></button>
+          <button type="button" class="bag-button" aria-label="Open bag" data-bag><img src="assets/icon-bag.png" alt=""><span class="bag-count" data-bag-count>0</span></button>
+          <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><img src="assets/icon-menu.png" alt=""></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="landscape" aria-hidden="true"></div>
+      <span class="ghost-mark" aria-hidden="true">L</span>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Digital marketplace</p>
+          <h1 id="hero-title">Your digital<br><em>universe.</em></h1>
+          <p class="intro">Discover game passes, creative tools, subscriptions, and gift cards in one place.</p>
+          <div class="hero-actions"><a class="primary" href="#products">Explore products <img src="assets/icon-arrow.png" alt=""></a><a class="secondary" href="#categories">Browse categories</a></div>
+        </div>
+        <img class="hero-mascot" src="assets/astronaut.webp" fetchpriority="high" alt="LUXORA’s smiling gold-visored astronaut floating above the lunar surface">
+      </div>
+    </section>
+    <section class="brand-marquee" aria-label="Supported platforms and digital brands">
+      <div class="brand-marquee-track">
+        <ul class="brand-marquee-list">
+          <li class="brand-item"><img src="assets/logos/discord.svg" width="20" height="20" alt="" decoding="async"><span>Discord</span></li>
+          <li class="brand-item"><img src="assets/logos/twitch.svg" width="20" height="20" alt="" decoding="async"><span>Twitch</span></li>
+          <li class="brand-item"><img src="assets/logos/steam.svg" width="20" height="20" alt="" decoding="async"><span>Steam</span></li>
+          <li class="brand-item"><img src="assets/logos/fortnite.svg" width="20" height="20" alt="" decoding="async"><span>Fortnite</span></li>
+          <li class="brand-item"><img src="assets/logos/nordvpn.svg" width="20" height="20" alt="" decoding="async"><span>NordVPN</span></li>
+          <li class="brand-item"><img src="assets/logos/expressvpn.svg" width="20" height="20" alt="" decoding="async"><span>ExpressVPN</span></li>
+          <li class="brand-item"><img src="assets/logos/adobe.svg" width="20" height="20" alt="" decoding="async"><span>Adobe</span></li>
+          <li class="brand-item"><img src="assets/logos/canva.svg" width="20" height="20" alt="" decoding="async"><span>Canva</span></li>
+          <li class="brand-item"><img src="assets/logos/duolingo.svg" width="20" height="20" alt="" decoding="async"><span>Duolingo</span></li>
+          <li class="brand-item"><img src="assets/logos/spotify.svg" width="20" height="20" alt="" decoding="async"><span>Spotify</span></li>
+          <li class="brand-item"><img src="assets/logos/netflix.svg" width="20" height="20" alt="" decoding="async"><span>Netflix</span></li>
+          <li class="brand-item"><img src="assets/logos/disneyplus.svg" width="20" height="20" alt="" decoding="async"><span>Disney+</span></li>
+          <li class="brand-item"><img src="assets/logos/primevideo.svg" width="20" height="20" alt="" decoding="async"><span>Prime Video</span></li>
+          <li class="brand-item"><img src="assets/logos/max.svg" width="20" height="20" alt="" decoding="async"><span>Max</span></li>
+          <li class="brand-item"><img src="assets/logos/youtube.svg" width="20" height="20" alt="" decoding="async"><span>YouTube</span></li>
+          <li class="brand-item"><img src="assets/logos/crunchyroll.svg" width="20" height="20" alt="" decoding="async"><span>Crunchyroll</span></li>
+          <li class="brand-item"><img src="assets/logos/chatgpt.svg" width="20" height="20" alt="" decoding="async"><span>ChatGPT</span></li>
+          <li class="brand-item"><img src="assets/logos/gemini.svg" width="20" height="20" alt="" decoding="async"><span>Gemini</span></li>
+          <li class="brand-item"><img src="assets/logos/perplexity.svg" width="20" height="20" alt="" decoding="async"><span>Perplexity</span></li>
+        </ul>
+        <ul class="brand-marquee-list" aria-hidden="true">
+          <li class="brand-item"><img src="assets/logos/discord.svg" width="20" height="20" alt="" decoding="async"><span>Discord</span></li>
+          <li class="brand-item"><img src="assets/logos/twitch.svg" width="20" height="20" alt="" decoding="async"><span>Twitch</span></li>
+          <li class="brand-item"><img src="assets/logos/steam.svg" width="20" height="20" alt="" decoding="async"><span>Steam</span></li>
+          <li class="brand-item"><img src="assets/logos/fortnite.svg" width="20" height="20" alt="" decoding="async"><span>Fortnite</span></li>
+          <li class="brand-item"><img src="assets/logos/nordvpn.svg" width="20" height="20" alt="" decoding="async"><span>NordVPN</span></li>
+          <li class="brand-item"><img src="assets/logos/expressvpn.svg" width="20" height="20" alt="" decoding="async"><span>ExpressVPN</span></li>
+          <li class="brand-item"><img src="assets/logos/adobe.svg" width="20" height="20" alt="" decoding="async"><span>Adobe</span></li>
+          <li class="brand-item"><img src="assets/logos/canva.svg" width="20" height="20" alt="" decoding="async"><span>Canva</span></li>
+          <li class="brand-item"><img src="assets/logos/duolingo.svg" width="20" height="20" alt="" decoding="async"><span>Duolingo</span></li>
+          <li class="brand-item"><img src="assets/logos/spotify.svg" width="20" height="20" alt="" decoding="async"><span>Spotify</span></li>
+          <li class="brand-item"><img src="assets/logos/netflix.svg" width="20" height="20" alt="" decoding="async"><span>Netflix</span></li>
+          <li class="brand-item"><img src="assets/logos/disneyplus.svg" width="20" height="20" alt="" decoding="async"><span>Disney+</span></li>
+          <li class="brand-item"><img src="assets/logos/primevideo.svg" width="20" height="20" alt="" decoding="async"><span>Prime Video</span></li>
+          <li class="brand-item"><img src="assets/logos/max.svg" width="20" height="20" alt="" decoding="async"><span>Max</span></li>
+          <li class="brand-item"><img src="assets/logos/youtube.svg" width="20" height="20" alt="" decoding="async"><span>YouTube</span></li>
+          <li class="brand-item"><img src="assets/logos/crunchyroll.svg" width="20" height="20" alt="" decoding="async"><span>Crunchyroll</span></li>
+          <li class="brand-item"><img src="assets/logos/chatgpt.svg" width="20" height="20" alt="" decoding="async"><span>ChatGPT</span></li>
+          <li class="brand-item"><img src="assets/logos/gemini.svg" width="20" height="20" alt="" decoding="async"><span>Gemini</span></li>
+          <li class="brand-item"><img src="assets/logos/perplexity.svg" width="20" height="20" alt="" decoding="async"><span>Perplexity</span></li>
+        </ul>
+      </div>
+    </section>
+    <section id="experience" class="experience" aria-labelledby="experience-title">
+      <span class="exp-watermark" aria-hidden="true">L</span>
+      <div class="wrap exp-inner">
+        <div class="exp-stage">
+          <img class="exp-crystal exp-crystal-tl" src="assets/boost-crystal.png" width="1254" height="1254" alt="" decoding="async">
+          <img class="exp-astronaut" src="assets/experience-astronaut.png" width="1254" height="1254" alt="Floating LUXORA astronaut mascot" decoding="async">
+          <img class="exp-crystal exp-crystal-br" src="assets/boost-crystal.png" width="1254" height="1254" alt="" decoding="async">
+        </div>
+        <div class="exp-content">
+          <p class="eyebrow"><span></span> The Luxora Experience</p>
+          <h2 id="experience-title">Beyond the ordinary.</h2>
+          <p class="exp-desc">A better way to shop for digital products.</p>
+          <div class="exp-cards">
+            <div class="exp-card">
+              <img class="exp-icon" src="assets/icon-fast-delivery.png" width="377" height="501" alt="" decoding="async">
+              <h3>Fast Delivery</h3>
+            </div>
+            <div class="exp-card">
+              <img class="exp-icon" src="assets/icon-secure-checkout.png" width="460" height="514" alt="" decoding="async">
+              <h3>Secure Checkout</h3>
+            </div>
+            <div class="exp-card">
+              <img class="exp-icon" src="assets/icon-reliable-support.png" width="535" height="493" alt="" decoding="async">
+              <h3>Reliable Support</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="products" class="wrap section" aria-labelledby="products-title">
+      <div class="products-head">
+        <p class="eyebrow"><span></span> SERVER BOOSTS</p>
+        <h2 id="products-title">Discover our products</h2>
+        <p class="products-sub">Server boost packages with fast delivery, secure checkout, and clear USD pricing.</p>
+        <a class="tp-bar" href="https://www.trustpilot.com/review/luxoramarket.lol" target="_blank" rel="noopener noreferrer" aria-label="View LUXORA Market on Trustpilot">
+          <span class="tp-stars" aria-hidden="true">
+            <span class="tp-star-box"><img src="assets/payments/trustpilot-star-white.png" width="12" height="12" alt=""></span>
+            <span class="tp-star-box"><img src="assets/payments/trustpilot-star-white.png" width="12" height="12" alt=""></span>
+            <span class="tp-star-box"><img src="assets/payments/trustpilot-star-white.png" width="12" height="12" alt=""></span>
+            <span class="tp-star-box"><img src="assets/payments/trustpilot-star-white.png" width="12" height="12" alt=""></span>
+            <span class="tp-star-box"><img src="assets/payments/trustpilot-star-white.png" width="12" height="12" alt=""></span>
+          </span>
+          <span class="tp-sep" aria-hidden="true"></span>
+          <span class="tp-label">Listed on</span>
+          <span class="tp-sep" aria-hidden="true"></span>
+          <span class="tp-brand"><img src="assets/payments/trustpilot-star.png" width="15" height="15" alt=""><strong>Trustpilot</strong></span>
+        </a>
+      </div>
+      <div id="product-list"></div>
+    </section>
+    <section id="categories" class="wrap section" aria-labelledby="category-title">
+      <div class="section-head"><h2 id="category-title">Shop by category</h2><a class="text-link" href="#products" data-show-all>View all products <img src="assets/icon-arrow.png" alt=""></a></div>
+      <div id="category-list"></div>
+    </section>
+    <section id="why-luxora" class="wrap section why-section" aria-labelledby="why-title">
+      <div class="why-head">
+        <p class="eyebrow"><span></span> LUXORA STANDARD</p>
+        <h2 id="why-title">Why Choose Luxora</h2>
+        <p class="why-sub">A better way to buy digital products. Fast, secure, and built for convenience.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card why-card-support">
+          <div class="why-copy">
+            <img class="why-badge-icon" src="assets/icon-reliable-support.png" width="535" height="493" alt="" decoding="async">
+            <h3>Real support</h3>
+            <p>Talk to real people through Discord or website support whenever you need help.</p>
+            <div class="why-channels" aria-hidden="true">
+              <span>Website Desk</span>
+              <span>Discord Support</span>
+            </div>
+          </div>
+          <div class="why-concierge" aria-hidden="true">
+            <div class="why-concierge-head">
+              <div class="why-concierge-id">
+                <img src="assets/robot.webp" width="32" height="32" alt="">
+                <div><strong>LUXORA Concierge</strong><small>Direct order assistance</small></div>
+              </div>
+              <span class="why-online"><span class="why-dot"></span>Online</span>
+            </div>
+            <div class="why-concierge-ref">
+              <img src="assets/boost-crystal.png" width="22" height="22" alt="">
+              <span>Order #LX-204 · 14 Server Boosts</span>
+            </div>
+            <div class="why-concierge-reply">
+              <img src="images/Luxora Logo.png" width="24" height="24" alt="">
+              <p>Invite verified. Your 14 boosts are now active on your server.</p>
+            </div>
+          </div>
+        </article>
+        <article class="why-card why-card-payments">
+          <div class="why-copy">
+            <img class="why-badge-icon" src="assets/icon-secure-checkout.png" width="460" height="514" alt="" decoding="async">
+            <h3>Secure payments</h3>
+            <p>Trusted payment methods for smooth and secure checkout.</p>
+          </div>
+          <div class="why-pay-vault" aria-label="Supported payment methods">
+            <div class="why-pay-row">
+              <div class="why-pay-track why-pay-left">
+                <div class="why-pay-group">
+                  <div class="why-pay-tile"><img src="assets/payments/paypal.png" width="26" height="26" alt="PayPal" loading="lazy"><span>PayPal</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/visa.png" width="26" height="26" alt="Visa" loading="lazy"><span>Visa</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/mastercard.png" width="26" height="26" alt="Mastercard" loading="lazy"><span>Mastercard</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/applepay.png" width="26" height="26" alt="Apple Pay" loading="lazy"><span>Apple Pay</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/googlepay.png" width="26" height="26" alt="Google Pay" loading="lazy"><span>Google Pay</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/skrill.png" width="26" height="26" alt="Skrill" loading="lazy"><span>Skrill</span></div>
+                </div>
+                <div class="why-pay-group" aria-hidden="true">
+                  <div class="why-pay-tile"><img src="assets/payments/paypal.png" width="26" height="26" alt="" loading="lazy"><span>PayPal</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/visa.png" width="26" height="26" alt="" loading="lazy"><span>Visa</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/mastercard.png" width="26" height="26" alt="" loading="lazy"><span>Mastercard</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/applepay.png" width="26" height="26" alt="" loading="lazy"><span>Apple Pay</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/googlepay.png" width="26" height="26" alt="" loading="lazy"><span>Google Pay</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/skrill.png" width="26" height="26" alt="" loading="lazy"><span>Skrill</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="why-pay-row">
+              <div class="why-pay-track why-pay-right">
+                <div class="why-pay-group">
+                  <div class="why-pay-tile"><img src="assets/payments/cashapp.png" width="26" height="26" alt="Cash App" loading="lazy"><span>Cash App</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/venmo.png" width="26" height="26" alt="Venmo" loading="lazy"><span>Venmo</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/zelle.png" width="26" height="26" alt="Zelle" loading="lazy"><span>Zelle</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/litecoin.png" width="26" height="26" alt="Litecoin" loading="lazy"><span>Litecoin</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/bitcoin.png" width="26" height="26" alt="Bitcoin" loading="lazy"><span>Bitcoin</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/usdt.png" width="26" height="26" alt="USDT" loading="lazy"><span>USDT</span></div>
+                </div>
+                <div class="why-pay-group" aria-hidden="true">
+                  <div class="why-pay-tile"><img src="assets/payments/cashapp.png" width="26" height="26" alt="" loading="lazy"><span>Cash App</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/venmo.png" width="26" height="26" alt="" loading="lazy"><span>Venmo</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/zelle.png" width="26" height="26" alt="" loading="lazy"><span>Zelle</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/litecoin.png" width="26" height="26" alt="" loading="lazy"><span>Litecoin</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/bitcoin.png" width="26" height="26" alt="" loading="lazy"><span>Bitcoin</span></div>
+                  <div class="why-pay-tile"><img src="assets/payments/usdt.png" width="26" height="26" alt="" loading="lazy"><span>USDT</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="why-card why-card-panel">
+          <div class="why-hub" aria-hidden="true">
+            <div class="why-hub-bar">
+              <div class="why-hub-brand">
+                <img src="images/Luxora Logo.png" width="20" height="20" alt="">
+                <span>LUXORA Account Hub</span>
+              </div>
+              <div class="why-hub-tabs">
+                <span class="is-active">Active</span>
+                <span>Orders</span>
+                <span>Saved</span>
+              </div>
+            </div>
+            <div class="why-hub-list">
+              <div class="why-hub-item is-featured">
+                <img class="why-hub-thumb" src="assets/server-boosts.png" width="88" height="33" alt="">
+                <div class="why-hub-info">
+                  <strong>30 Server Boosts</strong>
+                  <small>#LX-9042 · Level 3 Server Perks</small>
+                </div>
+                <div class="why-hub-actions">
+                  <span class="why-status">Active</span>
+                  <span class="why-chip">Manage</span>
+                </div>
+              </div>
+              <div class="why-hub-item">
+                <img class="why-hub-gem" src="assets/boost-crystal.png" width="26" height="26" alt="">
+                <div class="why-hub-info">
+                  <strong>14 Server Boosts</strong>
+                  <small>#LX-8819 · Saved to panel</small>
+                </div>
+                <div class="why-hub-actions">
+                  <span class="why-status">Completed</span>
+                  <span class="why-chip">Details</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="why-copy">
+            <h3>Your own panel</h3>
+            <p>Track purchases, access product details, and manage everything in one place.</p>
+          </div>
+        </article>
+        <article class="why-card why-card-delivery">
+          <div class="why-flow" aria-hidden="true">
+            <div class="why-flow-head">
+              <span class="why-live-label"><span class="why-dot"></span>AUTO-DISPATCH</span>
+              <span class="why-flow-tag">Automated</span>
+            </div>
+            <div class="why-flow-rail"><span class="why-flow-beam"></span></div>
+            <div class="why-flow-nodes">
+              <div class="why-flow-node">
+                <img src="assets/icon-secure-checkout.png" width="22" height="22" alt="">
+                <div><strong>Order Confirmed</strong><small>Payment verified</small></div>
+                <span class="why-flow-num">01</span>
+              </div>
+              <div class="why-flow-node">
+                <img src="assets/boost-crystal.png" width="22" height="22" alt="">
+                <div><strong>Package Prepared</strong><small>Boosts allocated</small></div>
+                <span class="why-flow-num">02</span>
+              </div>
+              <div class="why-flow-node is-final">
+                <img src="assets/icon-fast-delivery.png" width="22" height="22" alt="">
+                <div><strong>Delivered to Server</strong><small>Ready to use</small></div>
+                <span class="why-flow-num">03</span>
+              </div>
+            </div>
+          </div>
+          <div class="why-copy">
+            <h3>Instant delivery</h3>
+            <p>Receive your order quickly after checkout with a smooth automated flow.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="support" class="wrap help-section" aria-labelledby="support-title">
+      <div class="help-intro">
+        <img class="helper-bot" src="assets/robot.webp" alt="LUXORA support robot" loading="lazy">
+        <p class="eyebrow">LUXORA support</p>
+        <h2 id="support-title">Market help desk</h2>
+        <p>Find out how products, pricing, and your bag work in the storefront preview.</p>
+      </div>
+      <div class="faq" id="faq">
+        <h3>Frequently asked questions</h3>
+        <details open><summary>Can I buy a product here?</summary><p>This is a storefront preview. You can explore listings and add items to your demo bag. Checkout and delivery are unavailable.</p></details>
+        <details><summary>What currency are the prices in?</summary><p>Each listing shows an example price in US dollars. The bag adds those prices together so you can preview a selection.</p></details>
+        <details><summary>Where is my bag saved?</summary><p>Your selection stays in this browser when local storage is available. Open Bag to review or remove items.</p></details>
+        <details><summary>How can I contact LUXORA?</summary><p>LUXORA’s official support link will appear here when the store opens.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <a href="#home" class="footer-logo"><img src="assets/wordmark.webp" loading="lazy" alt="LUXORA Market"></a>
+    <nav aria-label="Footer navigation"><a href="#products"><img src="assets/icon-grid.png" alt="">Products</a><a href="#support"><img src="assets/icon-support.png" alt="">Support</a><a href="#faq">FAQ</a></nav>
+    <small>Storefront preview</small>
+  </div></footer>
+  <div class="mobile-backdrop" data-mobile-backdrop aria-hidden="true"></div>
+  <div id="mobile-sheet" class="mobile-sheet" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-sheet-top">
+      <span class="mobile-sheet-handle" aria-hidden="true"></span>
+      <button type="button" class="mobile-sheet-close" data-mobile-close aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-sheet-links" aria-label="Mobile sections">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <a href="#support">Support</a>
+    </nav>
+    <div class="mobile-sheet-actions">
+      <button type="button" class="mobile-sheet-btn" data-mobile-search><img src="assets/icon-search.png" alt=""><span>Search Products</span></button>
+      <button type="button" class="mobile-sheet-btn" data-mobile-bag><img src="assets/icon-bag.png" alt=""><span>View Bag</span><span class="bag-count" data-bag-count>0</span></button>
+      <a class="mobile-sheet-cta" href="#products" data-mobile-cta>Shop Boosts</a>
+    </div>
+  </div>
+  <nav class="mobile-dock" aria-label="Mobile navigation">
+    <a class="mobile-dock-item" href="#products" data-dock-store>
+      <span class="mobile-dock-icon"><img src="assets/icon-grid.png" alt=""></span>
+      <span>Store</span>
+    </a>
+    <button type="button" class="mobile-dock-item" data-mobile-search>
+      <span class="mobile-dock-icon"><img src="assets/icon-search.png" alt=""></span>
+      <span>Search</span>
+    </button>
+    <button type="button" class="mobile-dock-item" data-mobile-bag>
+      <span class="mobile-dock-icon"><img src="assets/icon-bag.png" alt=""><span class="mobile-dock-badge" data-bag-count>0</span></span>
+      <span>Bag</span>
+    </button>
+    <button type="button" class="mobile-dock-item" data-mobile-menu aria-expanded="false" aria-controls="mobile-sheet">
+      <span class="mobile-dock-icon mobile-dock-menu-box">
+        <img class="dock-menu-open" src="assets/icon-menu.png" alt="">
+        <span class="dock-menu-close" aria-hidden="true">&times;</span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </nav>
+</body>
+</html>
