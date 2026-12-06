@@ -1,6 +1,6 @@
-import { getOrdersCollection, isMongoConfigured } from '../_lib/db.js';
-import { sendOrderConfirmedEmail } from '../_lib/email.js';
-import { verifyNowPaymentsSignature } from '../_lib/nowpayments.js';
+import { getOrdersCollection, isMongoConfigured } from '../../src/lib/db.js';
+import { sendOrderConfirmedEmail } from '../../src/lib/email.js';
+import { verifyNowPaymentsSignature } from '../../src/lib/nowpayments.js';
 
 const PAID_STATUSES = new Set(['confirmed', 'finished']);
 

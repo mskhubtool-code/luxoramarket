@@ -1,5 +1,5 @@
-import { getOrdersCollection, isMongoConfigured } from '../_lib/db.js';
-import { getNowPaymentStatus } from '../_lib/nowpayments.js';
+import { getOrdersCollection, isMongoConfigured } from '../../src/lib/db.js';
+import { getNowPaymentStatus } from '../../src/lib/nowpayments.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {

@@ -1,6 +1,6 @@
-import { getDb, isMongoConfigured } from './_lib/db.js';
-import { isResendConfigured } from './_lib/email.js';
-import { isNowPaymentsConfigured } from './_lib/nowpayments.js';
+import { getDb, isMongoConfigured } from '../src/lib/db.js';
+import { isResendConfigured } from '../src/lib/email.js';
+import { isNowPaymentsConfigured } from '../src/lib/nowpayments.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {

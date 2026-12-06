@@ -1,8 +1,8 @@
 import crypto from 'node:crypto';
-import { CRYPTO_METHODS, PRODUCT_MAP } from '../_lib/catalog.js';
-import { getOrdersCollection, isMongoConfigured } from '../_lib/db.js';
-import { sendOrderCreatedEmail } from '../_lib/email.js';
-import { createNowPayment, isNowPaymentsConfigured } from '../_lib/nowpayments.js';
+import { CRYPTO_METHODS, PRODUCT_MAP } from '../../src/lib/catalog.js';
+import { getOrdersCollection, isMongoConfigured } from '../../src/lib/db.js';
+import { sendOrderCreatedEmail } from '../../src/lib/email.js';
+import { createNowPayment, isNowPaymentsConfigured } from '../../src/lib/nowpayments.js';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
