@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111110">
+  <title>Log in — LUXORA Market</title>
+  <link rel="icon" href="images/Luxora Logo.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/auth.css">
+  <script defer src="scripts/auth.js"></script>
+</head>
+<body class="auth-body">
+  <main class="auth-frame">
+    <section class="auth-panel" aria-labelledby="auth-title">
+      <div class="auth-box">
+        <a class="auth-brand" href="/" aria-label="LUXORA Market home">
+          <img src="images/Luxora Logo.png" width="38" height="38" alt="">
+          <span>LUXORA<small>MARKET</small></span>
+        </a>
+
+        <div class="auth-head">
+          <h1 id="auth-title">Welcome back<span class="auth-accent">.</span></h1>
+          <p>Sign in to access your Luxora account.</p>
+        </div>
+
+        <form class="auth-form" data-auth-form="login" novalidate>
+          <div class="auth-field">
+            <label for="login-identifier">Email or username</label>
+            <input id="login-identifier" name="identifier" type="text" autocomplete="username" placeholder="Enter your email or username" required>
+          </div>
+
+          <div class="auth-field">
+            <label for="login-password">Password</label>
+            <div class="auth-input-wrap">
+              <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+              <button type="button" class="auth-toggle" data-toggle-password aria-controls="login-password" aria-pressed="false" aria-label="Show password">Show</button>
+            </div>
+          </div>
+
+          <div class="auth-row">
+            <label class="auth-check">
+              <input type="checkbox" name="remember">
+              <span>Remember me</span>
+            </label>
+            <a class="auth-link" href="/forgot-password.html">Forgot password?</a>
+          </div>
+
+          <p class="auth-feedback" data-auth-feedback role="status" hidden></p>
+
+          <button type="submit" class="auth-submit">
+            <span>Log in</span>
+            <img src="assets/icon-arrow.png" width="15" height="15" alt="">
+          </button>
+        </form>
+
+        <div class="auth-divider"><span>or</span></div>
+
+        <div class="auth-socials">
+          <button type="button" class="auth-social" data-oauth="Discord">
+            <img class="auth-social-logo" src="assets/auth/discord.png" width="19" height="19" alt="">
+            <span>Continue with Discord</span>
+            <img class="auth-social-arrow" src="assets/icon-arrow.png" width="14" height="14" alt="">
+          </button>
+          <button type="button" class="auth-social" data-oauth="Google">
+            <img class="auth-social-logo" src="assets/auth/google.png" width="19" height="19" alt="">
+            <span>Continue with Google</span>
+            <img class="auth-social-arrow" src="assets/icon-arrow.png" width="14" height="14" alt="">
+          </button>
+        </div>
+
+        <p class="auth-footer-note">Don't have an account? <a href="/register.html">Create an account</a></p>
+      </div>
+    </section>
+
+    <aside class="auth-art" aria-hidden="true">
+      <img src="images/luxora-auth-portal.png" width="1122" height="1402" alt="LUXORA astronaut floating beyond the golden portal">
+    </aside>
+  </main>
+</body>
+</html>

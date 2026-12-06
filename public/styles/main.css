@@ -40,12 +40,13 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .site-header.is-scrolled .site-nav a[aria-current]::after{bottom:11px}
 .site-nav a:hover,.site-footer a:hover{color:var(--amber)}
 .nav-tools{display:flex;align-items:center;gap:11px}
-.nav-tools button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--edge);background:transparent;border-radius:8px;min-height:40px}
+.nav-tools button,.nav-tools .nav-login{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--edge);background:transparent;border-radius:8px;min-height:40px}
 .nav-tools img{width:18px;height:18px;object-fit:contain}
 .nav-tools .search-button{border-color:transparent;width:40px}
 .nav-tools .bag-button{background:#1d1d1b;padding:0 10px;gap:6px;font-size:13px;font-weight:570}
+.nav-tools .nav-login{background:#1d1d1b;padding:0 13px;font-size:13px;font-weight:570;color:var(--text);white-space:nowrap}
 .bag-count{min-width:18px;text-align:center;border-radius:4px;padding:2px 4px;background:#3c3528;color:#f2cf88;font-size:11px}
-.nav-tools button:hover{background:#2a2823}
+.nav-tools button:hover,.nav-tools .nav-login:hover{background:#2a2823}
 .nav-tools .menu-button{display:none}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#080807;border-bottom:1px solid #494031}
 .landscape{position:absolute;z-index:-2;inset:0;background:url("../assets/lunar-landscape.webp") center 57%/cover no-repeat}
